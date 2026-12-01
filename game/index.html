@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMEN DRIFT — an original arcade game</title>
+<meta name="description" content="LUMEN DRIFT: pilot a light-skiff through the void, harvest lumen orbs, dodge the shards. An original arcade game for the make.fun best arcade game bounty.">
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #020208;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  #wrap {
+    text-align: center;
+  }
+  canvas {
+    display: block;
+    width: min(1280px, 100vw);
+    height: auto;
+    background: #050510;
+    box-shadow: 0 0 60px rgba(125, 249, 255, 0.12);
+  }
+  #hint {
+    color: #8fa8c8;
+    font-size: 13px;
+    margin: 10px 0 0;
+    letter-spacing: 0.04em;
+  }
+  #hint b { color: #eaf6ff; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <p id="hint"><b>WASD / arrows</b> or <b>mouse</b> to fly &nbsp;•&nbsp; <b>P</b> pause &nbsp;•&nbsp; <b>M</b> mute &nbsp;•&nbsp; <b>R</b> restart &nbsp;•&nbsp; gold orbs near shards pay double</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
