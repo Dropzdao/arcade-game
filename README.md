@@ -30,6 +30,15 @@ node serve.ts
 # open http://localhost:8080
 ```
 
+Deterministic scenes for screenshots: `?shot=start|play|surge|end&seed=1`
+(see `shots.json` — each scene is a real render of the game's own code).
+
+## Screenshots
+
+Four real renders, in `screenshots/`: the title screen, mid-wave action,
+a crowded wave-4 surge with a live x5 combo, and game over with the final
+score. The first by name (`1-start.jpg`) is the cover.
+
 ## Layout
 
 - `game/index.html` — the page and its canvas

@@ -22,6 +22,8 @@ if (existsSync(join(here, 'screenshots'))) {
 
 // The scorer's caps: game/ at most 993 files and 48 MiB, screenshots at
 // most 4 files of 256 KiB each, and the dossier text at most 160 KiB.
+// The program writes only from the repository beside it, so two runs over
+// the same commit always write the same bytes (the grader requires this).
 const caps: DossierCaps = {
   text_max_bytes: 163840,
   screenshots: { max: 4, max_bytes: 262144 },
